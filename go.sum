@@ -32,6 +32,8 @@ github.com/FilenCloudDienste/filen-sdk-go v0.0.42 h1:ZmVmF2xqJaBIeOJbfpM1ZhzVeph
 github.com/FilenCloudDienste/filen-sdk-go v0.0.42/go.mod h1:04cb5JPPtQcG/jnqPWHF3bBmea8mJqC94vjosc7BzJA=
 github.com/Files-com/files-sdk-go/v3 v3.3.194 h1:dtOFxSTWWRpkmvXa6ycNiw8dVDu1wkgzcXyVV1VafNc=
 github.com/Files-com/files-sdk-go/v3 v3.3.194/go.mod h1:rl0WumSN9gSo775DgvQv+wMQ8rlb0ES/1hU5jkMtLXg=
+github.com/Goga211/go-nfs-client v0.0.0-20261212085358-390471da2d9f h1:aNsR4QnAJ6Qu5kF4lLiIhuzUQzAivXjloAp+UW57ScM=
+github.com/Goga211/go-nfs-client v0.0.0-20261212085358-390471da2d9f/go.mod h1:Tq++Lr/FgiS3X48q5FETemXiSLGuYMQT2sPjYNPJSwA=
 github.com/IBM/go-sdk-core/v5 v5.25.1 h1:vLQ5/fjn7+Fc4tWmyALqLytMM4Lrh4XHLUogaZWZ2w8=
 github.com/IBM/go-sdk-core/v5 v5.25.1/go.mod h1:mhCkszCCPNBJiXo+CeDvABZMTs6A+GfmIgeVV95UfaI=
 github.com/Masterminds/semver/v3 v3.5.0 h1:kQceYJfbupGfZOKZQg0kou0DgAKhzDg2NZPAwZ/2OOE=
@@ -598,8 +600,6 @@ github.com/unknwon/goconfig v1.0.0 h1:rS7O+CmUdli1T+oDm7fYj1MwqNWtEJfNj+FqcUHML8
 github.com/unknwon/goconfig v1.0.0/go.mod h1:qu2ZQ/wcC/if2u32263HTVC39PeOQRSmidQk3DuDFQ8=
 github.com/willscott/go-nfs v0.1.0 h1:JIKQz0V9avsb4oYOIzTQBazh3FFYExCGuXqM1BaA/ns=
 github.com/willscott/go-nfs v0.1.0/go.mod h1:HEkMWMzgrEKpF6pmcfNzv3bx8BXHRGeHXnO/3fBLv6E=
-github.com/willscott/go-nfs-client v0.0.0-20261119163802-435f28074572 h1:5rTDLNB6qC0mEnGfzFu9G/gQx7kUvqJQ1VLZpWACM1E=
-github.com/willscott/go-nfs-client v0.0.0-20261119163802-435f28074572/go.mod h1:Tq++Lr/FgiS3X48q5FETemXiSLGuYMQT2sPjYNPJSwA=
 github.com/winfsp/cgofuse v1.6.1-0.20260531120352-2fa812d1bdc7 h1:NObFZ97L9X6GLyHYDtJC39jBsneK/+emGR7hH9g5Ego=
 github.com/winfsp/cgofuse v1.6.1-0.20260531120352-2fa812d1bdc7/go.mod h1:uxjoF2jEYT3+x+vC2KJddEGdk/LU8pRowXmyVMHSV5I=
 github.com/wk8/go-ordered-map/v2 v2.1.8 h1:5h/BUHu93oj4gIdvHHHGsScSTMijfx5PeYkE/fJgbpc=
